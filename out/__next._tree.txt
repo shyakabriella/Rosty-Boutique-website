@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/2ryuk0ezrpt47.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500&display=swap","style"]
+:HL["/img/logo.webp","image"]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"lBE6UujrUAC4fLXSQmBaM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

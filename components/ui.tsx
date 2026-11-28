@@ -1,0 +1,12 @@
+import Link from 'next/link';
+import type { CSSProperties, ReactNode } from 'react';
+import { R, N, E, MAP, SITE, wa } from '@/lib/data';
+const css = (s: string) => Object.fromEntries(s.split(';').filter(Boolean).map(x => { const [a, b] = x.split(':'); return [a.replace(/-./g, m => m[1].toUpperCase()), b]; })) as CSSProperties;
+export const Img = ({ k, a, s }: { k: string; a: string; s?: string }) => <img src={`/img/${k}.webp`} alt={a} loading="lazy" decoding="async" style={s ? css(s) : undefined} />;
+export const Wa = () => <svg className="i"><use href="#wa" /></svg>;
+export const RoomTiles = () => <div className="tg">{R.map(r => <Link key={r[0]} href="/rooms/"><figure><Img k={r[3]} a={r[0]} s={r[4]} /><figcaption>{r[0]}<small>RWF {r[2]} per night</small></figcaption></figure></Link>)}</div>;
+export const Tiles = ({ a }: { a: string[][] }) => <div className="tg">{a.map(x => <figure key={x[0]}><Img k={x[0]} a={x[1]} /><figcaption>{x[1]}</figcaption></figure>)}</div>;
+export const Soon = () => <div className="tg">{['ext1', 'bar', 'bed2'].map(k => <figure className="bs" key={k}><Img k={k} a="Blog post coming soon" /><figcaption>New post coming soon<small>Blog</small></figcaption></figure>)}</div>;
+export const PT = ({ h, p }: { h: string; p: string }) => <div className="pt"><h1>{h}</h1><p>{p}</p></div>;
+export const Contact = () => <div className="gp ci"><div><h3>Reservation and booking</h3><p><a className="l" href={`tel:+${N}`}>+250 792 400 444</a></p><a className="btn wa" target="_blank" rel="noopener" href={wa('Hello Rosty Boutique Hotel, I have a question about booking.')}><Wa />Chat on WhatsApp</a></div><div><h3>Email</h3><p><a className="l" href={`mailto:${E}`}>{E}</a></p></div><div><h3>Location</h3><p>KG 11 Av 119, Kimironko, Kigali, Rwanda</p><a className="btn" target="_blank" rel="noopener" href={MAP}>Open in Google Maps</a></div></div>;
+export const Page = ({ n, p, children }: { n: string; p: string; children: ReactNode }) => <div className="pg on"><div className="w">{children}</div><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: n, item: SITE + p }] }) }} /></div>;

@@ -1,0 +1,3 @@
+import { R, TOTAL, NAME, N, E, SITE } from '@/lib/data';
+export const dynamic = 'force-static';
+export const GET = () => new Response(`# ${NAME}\n\n> Boutique hotel in Kimironko, Kigali, Rwanda: ${TOTAL} rooms in ${R.length} types, a bar and restaurant, gardens and parking.\n\n- Address: KG 11 Av 119, Kimironko, Kigali, Rwanda\n- Phone and WhatsApp: +${N}\n- Email: ${E}\n\n## Pages\n- Rooms and prices: ${SITE}/rooms/\n- Restaurant and bar: ${SITE}/restaurant/\n- Events and hall (weddings, meetings, celebrations): ${SITE}/events/\n- Gallery: ${SITE}/gallery/\n- Booking and contact: ${SITE}/booking/\n- Blog: ${SITE}/blog/\n\n## Rooms (RWF per night)\n${R.map(r => `- ${r[0]}: ${r[2]}`).join('\n')}\n`, { headers: { 'content-type': 'text/plain; charset=utf-8' } });

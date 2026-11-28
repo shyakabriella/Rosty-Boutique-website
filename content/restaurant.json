@@ -1,0 +1,70 @@
+{
+  "food": [
+    {
+      "image": "f1",
+      "title": "Grilled beef bites"
+    },
+    {
+      "image": "f8",
+      "title": "Sticky chicken skewers"
+    },
+    {
+      "image": "f2",
+      "title": "Spiced skewers"
+    },
+    {
+      "image": "f3",
+      "title": "Whole grilled fish"
+    },
+    {
+      "image": "f5",
+      "title": "Glazed roast duck"
+    },
+    {
+      "image": "f4",
+      "title": "Herb roast chicken"
+    },
+    {
+      "image": "f6",
+      "title": "Loaded wraps"
+    },
+    {
+      "image": "f7",
+      "title": "Fresh fruit salad"
+    }
+  ],
+  "drinks": [
+    {
+      "image": "d1",
+      "title": "Fresh mojitos"
+    },
+    {
+      "image": "d2",
+      "title": "Fruit sangria"
+    },
+    {
+      "image": "d3",
+      "title": "Rimmed cocktails"
+    },
+    {
+      "image": "taps",
+      "title": "Beer on tap"
+    },
+    {
+      "image": "hen",
+      "title": "Fine cognac"
+    },
+    {
+      "image": "jam",
+      "title": "Smooth Irish whiskey"
+    },
+    {
+      "image": "bub",
+      "title": "Sparkling brut"
+    },
+    {
+      "image": "jw",
+      "title": "Aged Scotch"
+    }
+  ]
+}
