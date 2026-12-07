@@ -7,15 +7,15 @@
 - Email: rostyboutiquehotel@gmail.com
 
 ## Pages
-- Rooms and prices: https://www.example.com/rooms/
-- Restaurant and bar: https://www.example.com/restaurant/
-- Events and hall (weddings, meetings, celebrations): https://www.example.com/events/
-- Gallery: https://www.example.com/gallery/
-- Booking and contact: https://www.example.com/booking/
-- Blog: https://www.example.com/blog/
+- Rooms: https://www.rostyboutiquehotel.com/rooms/
+- Restaurant and bar: https://www.rostyboutiquehotel.com/restaurant/
+- Events and hall (weddings, meetings, celebrations): https://www.rostyboutiquehotel.com/events/
+- Gallery: https://www.rostyboutiquehotel.com/gallery/
+- Booking and contact: https://www.rostyboutiquehotel.com/booking/
+- Blog: https://www.rostyboutiquehotel.com/blog/
 
-## Rooms (RWF per night)
-- Deluxe Queen Room: 70,000
-- Standard Double Room: 60,000
-- Standard Twin Room: 50,000
-- Economy Single Room: 20,000
+## Rooms
+- Deluxe Queen Room
+- Standard Double Room
+- Standard Twin Room
+- Economy Single Room

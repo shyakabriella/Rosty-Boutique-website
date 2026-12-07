@@ -2,7 +2,6 @@
   {
     "name": "Deluxe Queen Room",
     "rooms": 4,
-    "price": "70,000",
     "image": "bed2",
     "imageStyle": "",
     "description": "A queen bed in deep velvet and crisp white linen, beside a leather armchair for quiet evenings. Our most refined room."
@@ -10,7 +9,6 @@
   {
     "name": "Standard Double Room",
     "rooms": 14,
-    "price": "60,000",
     "image": "bed1",
     "imageStyle": "",
     "description": "A tufted golden headboard, a bright window with a view over the neighbourhood and a calm, warm finish."
@@ -18,7 +16,6 @@
   {
     "name": "Standard Twin Room",
     "rooms": 5,
-    "price": "50,000",
     "image": "bed3",
     "imageStyle": "",
     "description": "Comfortable and practical for friends or colleagues, with a wardrobe, bedside table and wall-mounted TV."
@@ -26,7 +23,6 @@
   {
     "name": "Economy Single Room",
     "rooms": 4,
-    "price": "20,000",
     "image": "bed3",
     "imageStyle": "transform:scale(1.4);transform-origin:left bottom",
     "description": "The simple, good-value choice for a solo traveller who needs a clean bed and a quiet night."

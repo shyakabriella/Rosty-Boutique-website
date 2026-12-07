@@ -11,7 +11,7 @@ IMPORTANT: before uploading, set the real domain (step 1). Until then the sitema
 
 ## 2. Change content (no coding)
 Everything editable is in `content/` as plain JSON:
-- `rooms.json`: room names, number of rooms, price per night, photo, description
+- `rooms.json`: room names, number of rooms, photo, description
 - `restaurant.json`: food and drinks (photo and title)
 - `gallery.json`: gallery photos and captions
 - `posts.json`: blog posts. Add an entry, for example
@@ -25,4 +25,4 @@ Then run `npm install` (first time only), `npm run build`, `./set-domain.sh http
 ## 3. Page wording and brand files
 Page text is in `app/*/page.tsx` (event hall: `app/events/page.tsx`). Logos and the brand sheet are in `brand/`.
 
-Room totals, the lowest and highest price, the booking room list and `llms.txt` update automatically from `rooms.json`. A few sentences of wording name specific rooms (for example the Rooms section in `app/page.tsx`); reread them if you add or remove a room type.
+Room totals and the room list in `llms.txt` update automatically from `rooms.json`. A few sentences of wording name specific rooms (for example the Rooms section in `app/page.tsx`); reread them if you add or remove a room type.

@@ -1,9 +1,10 @@
 'use client';
 import Link from 'next/link';
+import BookingLink from './BookingLink';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { E } from '@/lib/data';
-const P = [['/', 'Home', 'Welcome to Rosty'], ['/rooms/', 'Rooms', 'Room types and prices'], ['/restaurant/', 'Restaurant', 'Food and drinks'], ['/events/', 'Events and hall', 'Weddings, meetings and celebrations'], ['/gallery/', 'Gallery', 'Moments around the hotel'], ['/blog/', 'Blog', 'Stories and news'], ['/booking/', 'Booking and contact', 'Reserve, call, email, find us']];
+const P = [['/', 'Home', 'Welcome to Rosty'], ['/rooms/', 'Rooms', 'Room types'], ['/restaurant/', 'Restaurant', 'Food and drinks'], ['/events/', 'Events and hall', 'Weddings, meetings and celebrations'], ['/gallery/', 'Gallery', 'Moments around the hotel'], ['/blog/', 'Blog', 'Stories and news']];
 const BG: Record<string, string> = { '/rooms/': 'bed1', '/restaurant/': 'bar', '/events/': 'bar', '/gallery/': 'ext2', '/booking/': 'ext3', '/blog/': 'ext1' };
 const BK = ['ext1', 'ext2', 'ext3', 'bar', 'bed1'], H = ['ext1', 'ext2', 'ext3'];
 // Header logo for each page: 0 = gold, 1 = gold on burgundy, 2 = burgundy on gold
@@ -27,10 +28,10 @@ export default function Chrome() {
   return <>
     <div id="bgl">{BK.map(b => <div key={b} className={b === k ? 'on' : ''} style={{ backgroundImage: `url(/img/${b}.webp)` }} />)}</div>
     <header className={'t' + (sc ? ' s' : '')} id="hd"><Link href="/"><img key={logo} className="lf" src={logo} alt="Rosty Boutique Hotel" /></Link>
-      <nav className="dn">{[1, 2, 3, 6].map(i => <Link key={i} href={P[i][0]}>{P[i][1].split(' ')[0]}</Link>)}</nav>
+      <nav className="dn">{[1, 2, 3].map(i => <Link key={i} href={P[i][0]}>{P[i][1].split(' ')[0]}</Link>)}<BookingLink>Booking</BookingLink></nav>
       <button className="btn" id="mb" aria-expanded={open} aria-controls="mn" onClick={() => setOpen(true)}><svg className="i s"><use href="#mu" /></svg>Menu</button></header>
     <div id="mn" className={open ? 'on' : ''} role="dialog" aria-label="Menu"><button className="btn x" onClick={() => setOpen(false)}>Close</button>
-      <nav>{P.map(p => <Link key={p[0]} href={p[0]} className={path === p[0] ? 'on' : ''} onClick={() => setOpen(false)}><b>{p[1]}</b><span>{p[2]}</span></Link>)}</nav>
+      <nav>{P.map(p => <Link key={p[0]} href={p[0]} className={path === p[0] ? 'on' : ''} onClick={() => setOpen(false)}><b>{p[1]}</b><span>{p[2]}</span></Link>)}<BookingLink onClick={() => setOpen(false)}><b>Booking</b><span>Reserve your stay online</span></BookingLink></nav>
       <p>+250 792 400 444 &nbsp; {E}<br />KG 11 Av 119, Kimironko, Kigali</p></div>
   </>;
 }

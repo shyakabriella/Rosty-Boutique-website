@@ -4,14 +4,12 @@ import rest from '@/content/restaurant.json';
 import gal from '@/content/gallery.json';
 import posts from '@/content/posts.json';
 // Content lives in /content (plain JSON). See README.
-export const R: any[][] = rooms.map(r => [r.name, r.rooms, r.price, r.image, r.imageStyle, r.description]);
+export const R = rooms;
 export const F: any[][] = rest.food.map(x => [x.image, x.title]);
 export const D: any[][] = rest.drinks.map(x => [x.image, x.title]);
 export const G: any[][] = gal.map(x => [x.image, x.caption]);
 export const POSTS: { title: string; date: string; image?: string; text: string[] }[] = posts as any;
-const px = R.map(r => Number(String(r[2]).replace(/,/g, '')));
-export const TOTAL = R.reduce((n, r) => n + Number(r[1]), 0);
-export const MIN = Math.min(...px).toLocaleString('en-US'), MAX = Math.max(...px).toLocaleString('en-US');
+export const TOTAL = R.reduce((n, r) => n + r.rooms, 0);
 // Final domain: set NEXT_PUBLIC_SITE_URL at build time (see README)
 export const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.example.com').replace(/\/$/, '');
 export const NAME = 'Rosty Boutique Hotel', N = '250792400444', E = 'rostyboutiquehotel@gmail.com';
